@@ -115,7 +115,7 @@ nav ul li a {
     font-size: 5vw;
     line-height: 5vw;
 
-    transform: translate(50%, -100%);
+    transform: translate(50%, 20%);
     position: absolute;
     top: 40%;
     right: 25%;
